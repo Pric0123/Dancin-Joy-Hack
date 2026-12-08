@@ -1,0 +1,6 @@
+numpy>=1.24
+jsbsim==1.3.1
+pytest>=7
+# training only (CUDA build recommended), e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.2
